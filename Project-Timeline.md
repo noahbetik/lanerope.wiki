@@ -24,7 +24,7 @@
 * Added more fields in account creation (birthday, gender)
 * Added list of associated athletes to each group card
 
-**May 31 - Jun 6 **
+**May 31 - Jun 6**
 * Created a pop-up for each athlete tile inside a list to assign/reassign to a group
 * Modified database pull routines to get all info upon app startup, with intent to modify later so that athletes and parents only pull info relevant to them, while coaches get all info
 * Modified athlete lists to draw from local copy of athlete info
